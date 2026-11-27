@@ -1,0 +1,10 @@
+{
+  "name": "سحاب — المرصد الجوي الشامل",
+  "description": "منصة عربية متكاملة للأحوال الجوية والطقس المباشر والتوقعات الساعية والأسبوعية ومؤشرات جودة الهواء والرياح وموسوعة الظواهر الجوية.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
